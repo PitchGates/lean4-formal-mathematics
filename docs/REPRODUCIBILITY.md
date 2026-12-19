@@ -84,3 +84,15 @@ and GitHub-hosted continuous integration remain pending.
 
 The project uses precompiled Mathlib caches to reduce
 dependency compilation time.
+
+## Cloud Reproducibility Confirmation
+
+On 2026-12-20, the initial project commit successfully
+passed GitHub Actions continuous integration on a
+GitHub-hosted Ubuntu runner.
+
+This confirms successful project reconstruction,
+compilation, and automated verification outside the
+original development server.
+
+The verification record is documented in VERIFICATION.md.

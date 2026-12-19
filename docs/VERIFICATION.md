@@ -70,3 +70,26 @@ be isolated from the production mathematical library.
 ## 7. Execution
 
     ./scripts/verify.sh
+
+## GitHub Actions Verification
+
+The initial project publication was successfully verified
+using a GitHub-hosted Ubuntu runner.
+
+- Date: 2026-12-20
+- Workflow: Lean Action CI
+- Workflow run: 1
+- Branch: main
+- Commit: 7fe55ea3772150a9258e4a7d11cd529797839e31
+- Workflow duration: 2 minutes 14 seconds
+- Build job duration: 2 minutes 6 seconds
+- Mathematical verification duration: 9 seconds
+- Result: SUCCESS
+
+The automated verification script reported:
+
+    PASS: ALL VERIFICATION CHECKS COMPLETED
+
+Verification evidence:
+
+https://github.com/PitchGates/lean4-formal-mathematics/actions/runs/50542569299/job/155953487573
