@@ -1,0 +1,144 @@
+# Formal Mathematics and Machine-Verified Proofs Using Lean 4
+
+A structured mathematical formalization and proof verification
+project developed using Lean 4 and Mathlib.
+
+## Project Overview
+
+This project explores mathematical formalization, interactive
+theorem proving, machine-verified reasoning, and systematic
+evaluation of mathematical proofs.
+
+The objective is to develop a reproducible collection of
+mathematical theorems, formal proof challenges, and proof
+evaluation cases across multiple mathematical disciplines.
+
+## Technology Stack
+
+- Lean 4 v4.37.1
+- Mathlib v4.37.1
+- Lake build system
+- Elan toolchain manager
+- Python 3
+- Bash
+- Git
+- Visual Studio Code with Lean 4
+
+## Mathematical Domains
+
+The planned mathematical library covers:
+
+- Mathematical foundations
+- Propositional and predicate logic
+- Algebra and inequalities
+- Number theory
+- Linear algebra
+- Probability theory
+- Mathematical statistics
+- Optimization
+
+## Project Structure
+
+    FormalMathematics/
+        Foundations/
+        Logic/
+        Algebra/
+        NumberTheory/
+        LinearAlgebra/
+        Probability/
+        Statistics/
+        Optimization/
+
+    ProofChallenges/
+        Problems/
+        ReferenceSolutions/
+
+    Evaluation/
+        InvalidProofs/
+        CorrectedProofs/
+
+    scripts/
+    tests/
+    docs/
+    .github/workflows/
+
+The structure includes directories reserved for future development.
+
+## Current Development Status
+
+| Deliverable | Completed | Target |
+|-------------|-----------|--------|
+| Environment verification proofs | 16 | 16 |
+| Substantive mathematical proofs | 0 | 100 |
+| Formal proof challenges | 0 | 20 |
+| Proof evaluation cases | 0 | 30 |
+
+Six initial Lean smoke-test proofs were verified outside
+the repository. Ten Mathlib verification theorems are
+included in the project library.
+
+Environment verification examples are excluded from the
+substantive mathematical proof count.
+
+## Installation
+
+Install Elan using the official Lean installation instructions:
+
+https://lean-lang.org/install/
+
+After obtaining the repository, execute from the project root:
+
+    lake exe cache get
+    lake build
+
+The Lean toolchain is pinned in `lean-toolchain`.
+Mathlib and its dependencies are specified in
+`lakefile.toml` and `lake-manifest.json`.
+
+## Automated Verification
+
+Execute:
+
+    ./scripts/verify.sh
+
+The verification pipeline checks:
+
+1. Lean toolchain compatibility.
+2. Dependency revision consistency.
+3. Incomplete proof markers.
+4. Initial mathematical verification and axiom dependencies.
+5. Warning-free project compilation.
+6. Public theorem accessibility.
+
+## Quality Assurance
+
+The initial verification framework has passed positive,
+negative, and regression tests.
+
+Invalid mathematical proofs, incomplete proofs, and
+simulated dependency revision mismatches were correctly
+rejected during controlled testing.
+
+## Documentation
+
+- [Reproducibility](docs/REPRODUCIBILITY.md)
+- [Verification methodology](docs/VERIFICATION.md)
+- [Development roadmap](docs/ROADMAP.md)
+- [Environment specifications](docs/ENVIRONMENT.md)
+
+## Project Status
+
+Active development.
+
+This repository is an independent mathematical programming
+and formal reasoning portfolio project.
+
+## License
+
+This project's original contributions are distributed
+under the MIT License.
+
+See [LICENSE](LICENSE) for the complete license terms.
+
+Third-party dependencies remain subject to their
+respective licenses.

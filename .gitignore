@@ -1,0 +1,28 @@
+# Lake dependencies and build artifacts
+/.lake/
+
+# Lean compiled artifacts
+*.olean
+*.ilean
+*.olean.server
+*.olean.private
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Local environment configuration
+.env
+.env.*
