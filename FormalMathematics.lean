@@ -13,3 +13,4 @@ public import FormalMathematics.Algebra.Inequalities
 public import FormalMathematics.NumberTheory.Arithmetic
 public import FormalMathematics.Sets.Operations
 public import FormalMathematics.Functions.Mappings
+public import FormalMathematics.LinearAlgebra.VectorSpaces

@@ -100,6 +100,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Linear algebra",
+      "path": "FormalMathematics/LinearAlgebra/VectorSpaces.lean",
+      "category": "portfolio",
+      "expected_theorems": 10,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }

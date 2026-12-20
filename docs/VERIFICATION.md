@@ -281,3 +281,23 @@ of propositional logic theorems.
 Phase 3 mathematical formalization is complete.
 All 35 planned Phase 3 theorems have passed
 machine verification and integration testing.
+
+## Checkpoint 25: Linear Algebra
+
+- Registered modules: 12
+- Environment theorems: 10
+- Portfolio theorems: 70
+- Total audited theorems: 80
+- New linear algebra theorems: 10
+- Strict mathematical verification: Passed
+- Public interface verification: Passed
+- Full regression verification: Passed
+
+The module verifies vector space identities,
+linear map properties, kernel and range closure,
+injectivity, and matrix transpose operations.
+
+An unnecessary scalar module assumption was
+removed from the vector cancellation theorem,
+preserving strict linter enforcement and
+improving mathematical generality.

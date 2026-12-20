@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 60 | 100 |
+| Substantive mathematical proofs | 70 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -329,3 +329,19 @@ theorems, the portfolio now contains
 These are guided formalization exercises
 verified by Lean. Independent proficiency
 assessment remains a separate milestone.
+
+## Linear Algebra
+
+Ten machine-verified theorems formalize vector
+space identities, linear transformations,
+kernel and range closure, the equivalence
+between injectivity and trivial kernels,
+and matrix transpose operations.
+
+The module uses abstract Mathlib vector spaces,
+real-valued linear maps, submodules, and matrices.
+
+Interface tests demonstrate theorem reuse over
+abstract and finite-dimensional vector spaces.
+
+Source: [VectorSpaces.lean](FormalMathematics/LinearAlgebra/VectorSpaces.lean)
