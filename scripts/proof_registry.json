@@ -31,6 +31,13 @@
       "category": "portfolio",
       "expected_theorems": 5,
       "allowed_axioms": []
+    },
+    {
+      "name": "Universal and existential quantification",
+      "path": "FormalMathematics/Logic/Quantifiers.lean",
+      "category": "portfolio",
+      "expected_theorems": 5,
+      "allowed_axioms": []
     }
   ]
 }

@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 15 | 100 |
+| Substantive mathematical proofs | 20 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -189,3 +189,19 @@ distinguishes constructively valid logical principles
 from principles requiring additional assumptions.
 
 Source: [Negation.lean](FormalMathematics/Logic/Negation.lean)
+
+## Mathematical Logic: Universal and Existential Quantification
+
+Five constructive predicate logic theorems formalize:
+
+- Universal quantifier specialization
+- Universal distribution over conjunction
+- Existential witness transformation
+- Existential distribution over disjunction
+- Negation of existential quantification
+
+All five theorems are universe-polymorphic and
+axiom-free. They do not require the underlying
+mathematical type to be inhabited.
+
+Source: [Quantifiers.lean](FormalMathematics/Logic/Quantifiers.lean)

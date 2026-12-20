@@ -16,7 +16,7 @@
 - [x] Propositions and implications (5/5 proofs verified)
 - [x] Conjunction and disjunction (5/5 proofs verified)
 - [x] Negation and contradiction (5/5 proofs verified)
-- [ ] Universal and existential quantification
+- [x] Universal and existential quantification (5/5 proofs verified)
 - [ ] Equality and rewriting
 - [ ] Mathematical induction
 - [ ] Interactive tactic development
