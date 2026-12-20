@@ -218,3 +218,20 @@ specialization to integers, rationals, and reals.
 Standard Lean foundational axioms are permitted
 where required by Mathlib. Unauthorized axioms
 and incomplete proofs remain prohibited.
+
+## Checkpoint 21: Mathematical Inequalities
+
+- Registered modules: 8
+- Environment theorems: 10
+- Portfolio theorems: 40
+- Total audited theorems: 50
+- New inequality theorems: 7
+- Strict mathematical verification: Passed
+- Public interface verification: Passed
+- Full regression verification: Passed
+
+The module demonstrates nonlinear arithmetic,
+positivity reasoning, order preservation, and
+reuse of Lagrange's two-square identity to
+establish the two-dimensional Cauchy-Schwarz
+inequality.

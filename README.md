@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 33 | 100 |
+| Substantive mathematical proofs | 40 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -253,3 +253,17 @@ formalization and polynomial normalization using
 Mathlib's ring tactic.
 
 Source: [Identities.lean](FormalMathematics/Algebra/Identities.lean)
+
+## Mathematical Inequalities
+
+Seven machine-verified real-valued inequalities
+cover linear arithmetic, convex combinations,
+arithmetic-geometric mean bounds, Cauchy-Schwarz,
+weighted Young inequalities, positivity, and
+monotonicity.
+
+The module demonstrates linear and nonlinear
+arithmetic automation and cross-module reuse
+of previously verified algebraic identities.
+
+Source: [Inequalities.lean](FormalMathematics/Algebra/Inequalities.lean)

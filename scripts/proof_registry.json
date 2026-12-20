@@ -56,6 +56,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Mathematical inequalities",
+      "path": "FormalMathematics/Algebra/Inequalities.lean",
+      "category": "portfolio",
+      "expected_theorems": 7,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
