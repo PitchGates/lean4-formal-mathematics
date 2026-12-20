@@ -200,3 +200,21 @@ definitional equality and induction.
 The Phase 2 mathematical proof target of 25
 theorems has been achieved. Independent proof
 construction competency remains to be assessed.
+
+## Checkpoint 20: Algebraic Identities
+
+- Registered modules: 7
+- Environment theorems: 10
+- Portfolio theorems: 33
+- Total audited theorems: 43
+- New algebraic theorems: 8
+- Strict mathematical verification: Passed
+- Public interface tests: Passed
+
+Algebraic theorems are generalized over arbitrary
+commutative rings. Interface tests demonstrate
+specialization to integers, rationals, and reals.
+
+Standard Lean foundational axioms are permitted
+where required by Mathlib. Unauthorized axioms
+and incomplete proofs remain prohibited.

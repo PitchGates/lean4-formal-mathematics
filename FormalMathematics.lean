@@ -8,3 +8,4 @@ public import FormalMathematics.Logic.Connectives
 public import FormalMathematics.Logic.Negation
 public import FormalMathematics.Logic.Quantifiers
 public import FormalMathematics.Logic.EqualityInduction
+public import FormalMathematics.Algebra.Identities

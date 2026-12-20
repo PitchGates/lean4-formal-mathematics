@@ -45,6 +45,17 @@
       "category": "portfolio",
       "expected_theorems": 5,
       "allowed_axioms": []
+    },
+    {
+      "name": "Algebraic identities",
+      "path": "FormalMathematics/Algebra/Identities.lean",
+      "category": "portfolio",
+      "expected_theorems": 8,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }

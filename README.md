@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 25 | 100 |
+| Substantive mathematical proofs | 33 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -236,3 +236,20 @@ without additional axiom dependencies.
 Independent interactive proof development and
 competency assessment remain separate learning
 objectives.
+
+## Algebraic Identities
+
+Eight machine-verified polynomial identities over
+arbitrary commutative rings cover:
+
+- Square and cube expansions
+- Sum and difference of cubes
+- Binomial multiplication
+- Lagrange's two-square identity
+- Algebraic telescoping identities
+
+The module demonstrates generic algebraic
+formalization and polynomial normalization using
+Mathlib's ring tactic.
+
+Source: [Identities.lean](FormalMathematics/Algebra/Identities.lean)
