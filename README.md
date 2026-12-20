@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 10 | 100 |
+| Substantive mathematical proofs | 15 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -173,3 +173,19 @@ All five theorems have passed strict Lean verification
 without additional axiom dependencies.
 
 Source: [Connectives.lean](FormalMathematics/Logic/Connectives.lean)
+
+## Mathematical Logic: Negation and Contradiction
+
+Five constructive theorems formalize:
+
+- Contradiction elimination
+- Constructive contraposition
+- Double negation introduction
+- De Morgan equivalence for disjunction
+- De Morgan implication for conjunction
+
+All five theorems are axiom-free. The module
+distinguishes constructively valid logical principles
+from principles requiring additional assumptions.
+
+Source: [Negation.lean](FormalMathematics/Logic/Negation.lean)

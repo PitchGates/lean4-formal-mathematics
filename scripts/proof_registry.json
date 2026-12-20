@@ -24,6 +24,13 @@
       "category": "portfolio",
       "expected_theorems": 5,
       "allowed_axioms": []
+    },
+    {
+      "name": "Negation and contradiction",
+      "path": "FormalMathematics/Logic/Negation.lean",
+      "category": "portfolio",
+      "expected_theorems": 5,
+      "allowed_axioms": []
     }
   ]
 }

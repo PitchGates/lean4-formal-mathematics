@@ -141,3 +141,20 @@ regular expressions and is not a complete Lean parser.
 The existing registry-driven auditor was extended
 through module registration without modifying
 its core verification implementation.
+
+## Checkpoint 16: Negation and Contradiction
+
+- Registered modules: 4
+- Environment theorems: 10
+- Portfolio theorems: 15
+- Total audited theorems: 25
+- Axiom-free theorems: 15
+- Successful build jobs: 18,459
+- Strict mathematical verification: Passed
+- Public interface and interoperability tests: Passed
+
+The negation module preserves constructive reasoning
+without additional axiom dependencies.
+
+Cross-module interface tests demonstrate composition
+of implication, connective, and negation theorems.

@@ -5,3 +5,4 @@ public import FormalMathematics.Foundations.MathlibVerification
 
 public import FormalMathematics.Logic.Implications
 public import FormalMathematics.Logic.Connectives
+public import FormalMathematics.Logic.Negation
