@@ -1,0 +1,22 @@
+{
+  "modules": [
+    {
+      "name": "Mathlib environment verification",
+      "path": "FormalMathematics/Foundations/MathlibVerification.lean",
+      "category": "environment",
+      "expected_theorems": 10,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Propositions and implications",
+      "path": "FormalMathematics/Logic/Implications.lean",
+      "category": "portfolio",
+      "expected_theorems": 5,
+      "allowed_axioms": []
+    }
+  ]
+}

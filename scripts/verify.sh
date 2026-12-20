@@ -63,59 +63,11 @@ echo "PASS: No incomplete proof markers detected."
 echo
 echo "========== 4. STRICT PROOF VERIFICATION =========="
 
-PROOF_LOG="$(mktemp)"
 BUILD_LOG="$(mktemp)"
 
-trap 'rm -f "$PROOF_LOG" "$BUILD_LOG"' EXIT
+trap 'rm -f "$BUILD_LOG"' EXIT
 
-lake env lean -DwarningAsError=true \
-    FormalMathematics/Foundations/MathlibVerification.lean \
-    2>&1 | tee "$PROOF_LOG"
-
-python3 - "$PROOF_LOG" <<'PY'
-import re
-import sys
-from pathlib import Path
-
-allowed = {
-    "propext",
-    "Classical.choice",
-    "Quot.sound",
-}
-
-output = Path(sys.argv[1]).read_text()
-reports = re.findall(
-    r"depends on axioms:\s*\[([^\]]*)\]",
-    output
-)
-
-axiom_free = output.count(
-    "does not depend on any axioms"
-)
-
-count = len(reports) + axiom_free
-
-if count != 10:
-    raise SystemExit(
-        f"FAIL: Expected 10 axiom reports, found {count}."
-    )
-
-for report in reports:
-    axioms = {
-        item.strip()
-        for item in report.split(",")
-        if item.strip()
-    }
-
-    unexpected = axioms - allowed
-
-    if unexpected:
-        raise SystemExit(
-            f"FAIL: Unexpected axioms: {unexpected}"
-        )
-
-print(f"PASS: All {count} axiom reports verified.")
-PY
+python3 scripts/audit_proofs.py
 
 echo
 echo "========== 5. FULL PROJECT BUILD =========="
@@ -132,8 +84,22 @@ echo "PASS: Warning-free project build."
 echo
 echo "========== 6. PUBLIC INTERFACE TEST =========="
 
-lake env lean -DwarningAsError=true \
-    tests/PublicInterface.lean
+shopt -s nullglob globstar
+
+TEST_FILES=(tests/**/*.lean)
+
+if [ "${#TEST_FILES[@]}" -eq 0 ]; then
+    echo "FAIL: No public interface tests found."
+    exit 1
+fi
+
+for TEST_FILE in "${TEST_FILES[@]}"; do
+    echo "Testing: $TEST_FILE"
+
+    lake env lean -DwarningAsError=true "$TEST_FILE"
+done
+
+echo "PASS: All ${#TEST_FILES[@]} interface files verified."
 
 echo
 echo "=========================================="

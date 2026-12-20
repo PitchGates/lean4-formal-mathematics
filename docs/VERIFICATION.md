@@ -93,3 +93,37 @@ The automated verification script reported:
 Verification evidence:
 
 https://github.com/PitchGates/lean4-formal-mathematics/actions/runs/50542569299/job/155953487573
+
+## Registry-Driven Mathematical Proof Auditing
+
+Introduced during Phase 2 on 2026-12-20.
+
+The verification framework uses:
+
+- scripts/proof_registry.json
+- scripts/audit_proofs.py
+- scripts/verify.sh
+
+Registered modules specify their expected theorem
+counts, categories and permitted axiom dependencies.
+
+The auditor checks theorem declarations, strict Lean
+verification, axiom reports and module registration.
+
+Public interface tests are discovered automatically
+from the tests directory.
+
+### Checkpoint 14 Results
+
+- Registered modules: 2
+- Environment theorems: 10
+- Portfolio theorems: 5
+- Total audited theorems: 15
+- Axiom-free theorems: 5
+- Interface test files: 2
+- Build jobs: 18,455
+- Build warnings and errors: 0
+- Regression verification: Passed
+
+Registry declaration detection uses source-level
+regular expressions and is not a complete Lean parser.

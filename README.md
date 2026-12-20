@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 0 | 100 |
+| Substantive mathematical proofs | 5 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -106,9 +106,9 @@ The verification pipeline checks:
 1. Lean toolchain compatibility.
 2. Dependency revision consistency.
 3. Incomplete proof markers.
-4. Initial mathematical verification and axiom dependencies.
+4. Registry-driven theorem verification and axiom auditing.
 5. Warning-free project compilation.
-6. Public theorem accessibility.
+6. Automated public interface testing.
 
 ## Quality Assurance
 
@@ -142,3 +142,19 @@ See [LICENSE](LICENSE) for the complete license terms.
 
 Third-party dependencies remain subject to their
 respective licenses.
+
+## Mathematical Logic: Propositions and Implications
+
+The first mathematical logic module contains five
+machine-verified constructive theorems:
+
+- Implication weakening
+- Implication permutation
+- Implication contraction
+- Implication distribution
+- Composition of implications
+
+All five theorems are axiom-free and accessible
+through the public FormalMathematics library.
+
+Source: [Implications.lean](FormalMathematics/Logic/Implications.lean)
