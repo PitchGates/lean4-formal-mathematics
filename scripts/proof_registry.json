@@ -89,6 +89,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Functions and mappings",
+      "path": "FormalMathematics/Functions/Mappings.lean",
+      "category": "portfolio",
+      "expected_theorems": 6,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }

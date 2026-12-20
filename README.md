@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 54 | 100 |
+| Substantive mathematical proofs | 60 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -294,3 +294,38 @@ membership reasoning, classical case analysis,
 and reuse of verified mathematical logic.
 
 Source: [Operations.lean](FormalMathematics/Sets/Operations.lean)
+
+## Functions and Mappings
+
+Six machine-verified theorems formalize
+injectivity, surjectivity, bijectivity,
+function composition, inverse functions,
+and preimage intersections.
+
+The module demonstrates constructive proofs,
+existential witness construction, equality
+reasoning, and cross-module theorem reuse.
+
+Source: [Mappings.lean](FormalMathematics/Functions/Mappings.lean)
+
+## Phase 3 Mathematical Formalization Milestone
+
+Phase 3 contributes 35 machine-verified
+mathematical theorems across five domains:
+
+| Domain | Verified theorems |
+|---|---:|
+| Algebraic identities | 8 |
+| Mathematical inequalities | 7 |
+| Elementary number theory | 8 |
+| Sets and set operations | 6 |
+| Functions and mappings | 6 |
+| Total | 35 |
+
+Combined with the 25 foundational logic
+theorems, the portfolio now contains
+60 of its planned 100 mathematical proofs.
+
+These are guided formalization exercises
+verified by Lean. Independent proficiency
+assessment remains a separate milestone.
