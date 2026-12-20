@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 40 | 100 |
+| Substantive mathematical proofs | 48 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -267,3 +267,16 @@ arithmetic automation and cross-module reuse
 of previously verified algebraic identities.
 
 Source: [Inequalities.lean](FormalMathematics/Algebra/Inequalities.lean)
+
+## Elementary Number Theory
+
+Eight machine-verified number theory theorems
+cover divisibility, parity, modular arithmetic,
+prime numbers, and finite arithmetic series.
+
+Proof techniques include existential witness
+construction, case analysis, integer arithmetic
+automation, polynomial normalization, and
+mathematical induction.
+
+Source: [Arithmetic.lean](FormalMathematics/NumberTheory/Arithmetic.lean)

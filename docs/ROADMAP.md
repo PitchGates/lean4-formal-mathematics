@@ -68,6 +68,6 @@ mathematical contributions.
 
 - [x] Algebraic identities (8/8)
 - [x] Mathematical inequalities (7/7)
-- [ ] Number theory (0/8)
+- [x] Number theory (8/8)
 - [ ] Sets and set operations (0/6)
 - [ ] Functions and mappings (0/6)
