@@ -15,3 +15,4 @@ public import FormalMathematics.Sets.Operations
 public import FormalMathematics.Functions.Mappings
 public import FormalMathematics.LinearAlgebra.VectorSpaces
 public import FormalMathematics.Probability.Events
+public import FormalMathematics.Statistics.EmpiricalMoments

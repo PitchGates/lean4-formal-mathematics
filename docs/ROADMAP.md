@@ -88,8 +88,8 @@ Cumulative portfolio proofs: 60/100.
 
 - [x] Linear algebra (10/10)
 - [x] Probability theory (10/10)
-- [ ] Mathematical statistics (0/10)
+- [x] Mathematical statistics (10/10)
 - [ ] Mathematical optimization (0/10)
 
-Phase 4 proofs completed: 20/40.
-Cumulative portfolio proofs: 80/100.
+Phase 4 proofs completed: 30/40.
+Cumulative portfolio proofs: 90/100.

@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 80 | 100 |
+| Substantive mathematical proofs | 90 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -362,3 +362,24 @@ Interface tests demonstrate theorem reuse
 and integration with the set theory module.
 
 Source: [Events.lean](FormalMathematics/Probability/Events.lean)
+
+## Mathematical Statistics
+
+Ten machine-verified statistical theorems
+and four reusable definitions formalize
+finite-sample means, empirical population
+variance, covariance, and mean squared error.
+
+The module establishes mean linearity,
+translation equivariance, zero-centered sums,
+variance nonnegativity, covariance symmetry,
+and finite-sample squared-error decomposition.
+
+Explicit nonempty sample assumptions are
+included where nonzero sample size is required.
+
+Variance uses population normalization by n,
+rather than the unbiased sample normalization
+by n minus one.
+
+Source: [EmpiricalMoments.lean](FormalMathematics/Statistics/EmpiricalMoments.lean)

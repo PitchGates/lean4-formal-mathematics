@@ -122,6 +122,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Mathematical statistics",
+      "path": "FormalMathematics/Statistics/EmpiricalMoments.lean",
+      "category": "portfolio",
+      "expected_theorems": 10,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
