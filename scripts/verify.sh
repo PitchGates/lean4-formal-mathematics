@@ -108,6 +108,19 @@ echo "========== 7. FORMAL PROOF CHALLENGE VERIFICATION =========="
 
 python3 scripts/verify_challenges.py
 
+
+echo
+echo "========== 8. SYNTHETIC AI PROOF EVALUATION =========="
+
+(
+    EVALUATION_REPORT_DIR="$(mktemp -d)"
+
+    trap 'rm -rf "$EVALUATION_REPORT_DIR"' EXIT
+
+    python3 scripts/evaluate_proofs.py \
+        --report-dir "$EVALUATION_REPORT_DIR"
+)
+
 echo "=========================================="
 echo " PASS: ALL VERIFICATION CHECKS COMPLETED"
 echo "=========================================="

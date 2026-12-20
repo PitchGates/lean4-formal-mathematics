@@ -396,3 +396,33 @@ portfolio theorem count.
 
 The existing CI workflow invokes the extended
 verification pipeline through scripts/verify.sh.
+
+## Checkpoint 30: Synthetic Proof Evaluation
+
+The automated evaluation pipeline verified:
+
+- 30 synthetic evaluation cases.
+- 25 strict candidate compilation failures.
+- 5 compiling candidates with documented semantic defects.
+- 30 corrected reference proofs.
+- 6 axiom-free reference proofs.
+- Zero unauthorized reference axioms.
+- Zero unexpected outcomes in the revised dataset.
+- 90 source and document SHA-256 integrity checks.
+- Five successful negative controls.
+
+The initial candidate evaluation produced two
+unexpected compilation successes: E011 and E020.
+
+Both were corrected, and the original observations
+are preserved in development_revisions.json.
+
+The evaluation pipeline is stage eight of the
+main verification script.
+
+CI uses temporary report directories to avoid
+overwriting published evaluation evidence.
+
+Compiler verification does not establish semantic
+fidelity to an informal mathematical specification.
+Semantic rejection labels remain documented judgments.

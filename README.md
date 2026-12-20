@@ -71,7 +71,7 @@ The structure includes directories reserved for future development.
 | Environment verification proofs | 16 | 16 |
 | Substantive mathematical proofs | 100 | 100 |
 | Formal proof challenges | 20 | 20 |
-| Proof evaluation cases | 0 | 30 |
+| Proof evaluation cases | 30 | 30 |
 
 Six initial Lean smoke-test proofs were verified outside
 the repository. Ten Mathlib verification theorems are
@@ -462,3 +462,45 @@ and axiom dependency auditing.
 These guided reference solutions are separate from
 the 100 registered portfolio theorems and do not
 constitute an independent competency assessment.
+
+## Synthetic AI Mathematical Proof Evaluation
+
+The evaluation component contains 30 synthetic
+defective proof candidates and 30 machine-verified
+corrected reference proofs.
+
+| Evaluation metric | Observed result |
+|---|---:|
+| Evaluation cases | 30 |
+| Strict candidate rejections | 25 |
+| Documented semantic rejections | 5 |
+| Verified corrected proofs | 30 |
+| Axiom-free corrected proofs | 6 |
+| Unexpected outcomes | 0 |
+| Unauthorized reference axioms | 0 |
+| Negative controls passed | 5 |
+
+Evaluation resources:
+
+- [Case catalogue](Evaluation/README.md)
+- [Evaluation rubric](Evaluation/EvaluationRubric.md)
+- [JSON results](Evaluation/Reports/evaluation_results.json)
+- [CSV results](Evaluation/Reports/evaluation_results.csv)
+- [Verification summary](Evaluation/Reports/SUMMARY.md)
+- [Development revisions](Evaluation/Reports/development_revisions.json)
+
+To regenerate the evaluation reports:
+
+    lake build
+    python3 scripts/evaluate_proofs.py
+
+Evaluation is also integrated into the main
+verification pipeline.
+
+Semantic rejection labels are documented judgments
+about statement fidelity. They are not automatically
+inferred by Lean.
+
+This deliberately constructed AI-assisted dataset
+is not an independent benchmark of AI model accuracy
+or independently assessed Lean proficiency.

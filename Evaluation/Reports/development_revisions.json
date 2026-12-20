@@ -1,0 +1,18 @@
+[
+  {
+    "id": "E011",
+    "original_candidate": "def candidate (n : ℕ) : Bool :=\n  Nat.succ n",
+    "original_expected_compilation": false,
+    "original_observed_compilation": true,
+    "reason_for_revision": "The original Nat-to-Bool definition compiled successfully. The candidate was revised to introduce an actual proof-type mismatch.",
+    "revised_candidate": "theorem candidate (n : ℕ) :\n    ((n : ℝ) + 1) = ((n + 1 : ℕ) : ℝ) := by\n  exact Nat.succ n"
+  },
+  {
+    "id": "E020",
+    "original_candidate": "theorem candidate (n : ℕ) :\n    n ∣ n := by\n  rfl",
+    "original_expected_compilation": false,
+    "original_observed_compilation": true,
+    "reason_for_revision": "The original rfl proof compiled because divisibility is reflexive in the current Lean environment. The candidate was revised to use an incorrect witness.",
+    "revised_candidate": "theorem candidate (n : ℕ) :\n    n ∣ n := by\n  exact ⟨0, by simp⟩"
+  }
+]
