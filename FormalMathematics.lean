@@ -16,3 +16,4 @@ public import FormalMathematics.Functions.Mappings
 public import FormalMathematics.LinearAlgebra.VectorSpaces
 public import FormalMathematics.Probability.Events
 public import FormalMathematics.Statistics.EmpiricalMoments
+public import FormalMathematics.Optimization.QuadraticObjectives

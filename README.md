@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 90 | 100 |
+| Substantive mathematical proofs | 100 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -383,3 +383,42 @@ rather than the unbiased sample normalization
 by n minus one.
 
 Source: [EmpiricalMoments.lean](FormalMathematics/Statistics/EmpiricalMoments.lean)
+
+## Mathematical Optimization
+
+Ten machine-verified optimization theorems
+establish quadratic loss nonnegativity,
+convexity, regularization bounds, analytical
+quadratic minimization, gradient descent
+contraction, and empirical least-squares
+optimality.
+
+Three reusable definitions represent squared
+loss, general quadratic objectives, and a
+gradient descent update.
+
+The final two theorems reuse the statistical
+squared-error decomposition to establish
+global optimality and uniqueness of the
+sample mean under constant-prediction MSE.
+
+Source: [QuadraticObjectives.lean](FormalMathematics/Optimization/QuadraticObjectives.lean)
+
+## 100-Theorem Mathematical Milestone
+
+The mathematical formalization target has
+been reached with 100 portfolio theorems
+and 10 additional environment verification
+theorems.
+
+All registered proofs pass strict Lean
+verification, dependency validation,
+permitted-axiom auditing, project builds,
+and public interface testing.
+
+Formal proof challenges and proof evaluation
+benchmarks remain separate deliverables.
+
+This repository represents guided mathematical
+formalization and does not constitute an
+independent proficiency assessment.

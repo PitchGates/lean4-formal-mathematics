@@ -133,6 +133,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Mathematical optimization",
+      "path": "FormalMathematics/Optimization/QuadraticObjectives.lean",
+      "category": "portfolio",
+      "expected_theorems": 10,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
