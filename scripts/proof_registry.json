@@ -17,6 +17,13 @@
       "category": "portfolio",
       "expected_theorems": 5,
       "allowed_axioms": []
+    },
+    {
+      "name": "Conjunction and disjunction",
+      "path": "FormalMathematics/Logic/Connectives.lean",
+      "category": "portfolio",
+      "expected_theorems": 5,
+      "allowed_axioms": []
     }
   ]
 }

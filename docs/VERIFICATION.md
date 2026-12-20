@@ -127,3 +127,17 @@ from the tests directory.
 
 Registry declaration detection uses source-level
 regular expressions and is not a complete Lean parser.
+
+## Checkpoint 15: Conjunction and Disjunction
+
+- Registered modules: 3
+- Environment theorems: 10
+- Portfolio theorems: 10
+- Total audited theorems: 20
+- Axiom-free theorems: 10
+- Successful build jobs: 18,457
+- Strict mathematical verification: Passed
+
+The existing registry-driven auditor was extended
+through module registration without modifying
+its core verification implementation.

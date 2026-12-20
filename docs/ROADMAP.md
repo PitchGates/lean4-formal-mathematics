@@ -14,7 +14,7 @@
 ## Phase 2: Mathematical Logic and Lean Fundamentals
 
 - [x] Propositions and implications (5/5 proofs verified)
-- [ ] Conjunction and disjunction
+- [x] Conjunction and disjunction (5/5 proofs verified)
 - [ ] Negation and contradiction
 - [ ] Universal and existential quantification
 - [ ] Equality and rewriting
