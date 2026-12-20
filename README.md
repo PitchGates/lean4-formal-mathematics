@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 20 | 100 |
+| Substantive mathematical proofs | 25 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -205,3 +205,34 @@ axiom-free. They do not require the underlying
 mathematical type to be inhabited.
 
 Source: [Quantifiers.lean](FormalMathematics/Logic/Quantifiers.lean)
+
+## Mathematical Logic: Equality, Rewriting and Induction
+
+Five constructive mathematical theorems formalize:
+
+- Equality symmetry
+- Equality transitivity
+- Function congruence
+- Natural number additive identities
+- Natural number addition associativity
+
+The arithmetic results use definitional equality,
+rewriting, function congruence, and explicit
+mathematical induction.
+
+All five theorems are axiom-free.
+
+Source: [EqualityInduction.lean](FormalMathematics/Logic/EqualityInduction.lean)
+
+## Phase 2 Mathematical Proof Milestone
+
+The mathematical proof target for Phase 2 has
+been achieved: 25 machine-verified constructive
+foundational theorems across five portfolio modules.
+
+All 25 portfolio theorems have been verified
+without additional axiom dependencies.
+
+Independent interactive proof development and
+competency assessment remain separate learning
+objectives.

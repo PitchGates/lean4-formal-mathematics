@@ -17,8 +17,8 @@
 - [x] Conjunction and disjunction (5/5 proofs verified)
 - [x] Negation and contradiction (5/5 proofs verified)
 - [x] Universal and existential quantification (5/5 proofs verified)
-- [ ] Equality and rewriting
-- [ ] Mathematical induction
+- [x] Equality and rewriting (3/3 proofs verified)
+- [x] Mathematical induction (2/2 proofs verified)
 - [ ] Interactive tactic development
 
 ## Phase 3: Mathematical Formalization

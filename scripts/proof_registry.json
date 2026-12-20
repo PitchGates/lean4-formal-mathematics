@@ -38,6 +38,13 @@
       "category": "portfolio",
       "expected_theorems": 5,
       "allowed_axioms": []
+    },
+    {
+      "name": "Equality, rewriting and mathematical induction",
+      "path": "FormalMathematics/Logic/EqualityInduction.lean",
+      "category": "portfolio",
+      "expected_theorems": 5,
+      "allowed_axioms": []
     }
   ]
 }
