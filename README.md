@@ -70,7 +70,7 @@ The structure includes directories reserved for future development.
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
 | Substantive mathematical proofs | 100 | 100 |
-| Formal proof challenges | 0 | 20 |
+| Formal proof challenges | 20 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
 Six initial Lean smoke-test proofs were verified outside
@@ -422,3 +422,43 @@ benchmarks remain separate deliverables.
 This repository represents guided mathematical
 formalization and does not constitute an
 independent proficiency assessment.
+
+## Formal Mathematical Proof Challenges
+
+The repository includes 20 guided mathematical
+challenges with machine-verified Lean 4 reference
+solutions across seven mathematical domains.
+
+| Domain | Verified challenges |
+|---|---:|
+| Logic | 3 |
+| Algebra and inequalities | 4 |
+| Number theory | 3 |
+| Sets and functions | 2 |
+| Linear algebra | 2 |
+| Probability and statistics | 3 |
+| Mathematical optimization | 3 |
+| **Total** | **20** |
+
+Challenge resources:
+
+- [Problem specifications](ProofChallenges/Problems/)
+- [Reference solutions](ProofChallenges/ReferenceSolutions/)
+- [Challenge documentation](ProofChallenges/README.md)
+- [Challenge registry](ProofChallenges/challenge_registry.json)
+
+After building the core library, run:
+
+```bash
+python3 scripts/verify_challenges.py
+```
+
+Challenge verification is also included in the
+standard project verification pipeline.
+
+All 20 reference proofs passed strict compilation
+and axiom dependency auditing.
+
+These guided reference solutions are separate from
+the 100 registered portfolio theorems and do not
+constitute an independent competency assessment.

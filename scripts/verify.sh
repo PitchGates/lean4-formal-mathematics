@@ -102,6 +102,12 @@ done
 echo "PASS: All ${#TEST_FILES[@]} interface files verified."
 
 echo
+
+echo
+echo "========== 7. FORMAL PROOF CHALLENGE VERIFICATION =========="
+
+python3 scripts/verify_challenges.py
+
 echo "=========================================="
 echo " PASS: ALL VERIFICATION CHECKS COMPLETED"
 echo "=========================================="

@@ -235,6 +235,15 @@ theorem empirical_squared_error_decomposition
           add_zero,
           sample_mean_constant]
 
+/-- Public characterization of empirical mean squared error
+through the empirical mean of pointwise squared differences. -/
+lemma mse_eq_sample_mean
+    {ι : Type*} [Fintype ι]
+    (x y : ι → ℝ) :
+    meanSquaredError x y =
+      sampleMean (fun i => (x i - y i)^2) := by
+  rfl
+
 #print axioms sample_mean_additivity
 #print axioms sample_mean_scaling
 #print axioms sample_mean_constant

@@ -365,3 +365,34 @@ statistical estimation.
 The 100-theorem mathematical milestone
 has been achieved under strict local
 verification requirements.
+
+## Checkpoint 29: Formal Proof Challenges
+
+Verification results:
+
+- Problem specifications: 20
+- Reference solution modules: 7
+- Verified challenge proofs: 20
+- Axiom-free challenge proofs: 3
+- Unauthorized axioms: 0
+- Incomplete proof dependencies: 0
+- Compiler warnings and errors: 0
+- Core registered theorems: 110
+- Core portfolio theorems: 100
+
+The challenge verifier checks registry consistency,
+document completeness, theorem declarations,
+strict compilation and axiom dependencies.
+
+Negative controls cover duplicate registry entries,
+empty problem specifications and incomplete proofs.
+
+Compatibility corrections included a public MSE
+characterization lemma and replacement of a
+deprecated Mathlib set membership declaration.
+
+Auxiliary lemmas are excluded from the registered
+portfolio theorem count.
+
+The existing CI workflow invokes the extended
+verification pipeline through scripts/verify.sh.

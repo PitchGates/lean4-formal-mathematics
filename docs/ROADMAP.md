@@ -106,3 +106,20 @@ Cumulative portfolio proofs: 100/100.
 
 Next: formal proof challenges and
 AI-generated proof evaluation.
+
+## Phase 5 Challenge Development Milestone
+
+- [x] Develop 20 mathematical challenge specifications.
+- [x] Implement 20 Lean 4 reference proofs.
+- [x] Complete strict compilation and axiom auditing.
+- [x] Implement automated challenge verification.
+- [x] Integrate challenge checks into the CI pipeline.
+- [x] Complete local negative-control testing.
+- [ ] Complete 30 synthetic AI proof evaluation cases.
+
+Formal proof challenges: 20/20.
+Core portfolio theorems: 100/100.
+AI proof evaluation cases: 0/30.
+
+Independent competency assessment remains separate
+from guided portfolio development.

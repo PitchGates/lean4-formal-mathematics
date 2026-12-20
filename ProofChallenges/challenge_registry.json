@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "provenance": "AI-assisted portfolio development",
+  "challenges": [
+    {
+      "id": "C001",
+      "category": "Logic",
+      "title": "Implication composition",
+      "difficulty": "Foundational",
+      "problem": "Given P implies Q, Q implies R, and R implies S, prove that P implies S.",
+      "strategy": "Introduce P and successively apply the three implications.",
+      "tactics": [
+        "intro",
+        "exact"
+      ],
+      "statement": "(P Q R S : Prop)\n(hPQ : P → Q)\n(hQR : Q → R)\n(hRS : R → S) :\nP → S",
+      "theorem": "ProofChallenges.Logic.c001",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Logic.lean"
+    },
+    {
+      "id": "C002",
+      "category": "Logic",
+      "title": "Constructive disjunction elimination",
+      "difficulty": "Foundational",
+      "problem": "If P or Q holds, and each implies R and S, prove that both R and S hold.",
+      "strategy": "Split the disjunction and construct the conjunction in each branch.",
+      "tactics": [
+        "rcases",
+        "exact"
+      ],
+      "statement": "(P Q R S : Prop)\n(h : P ∨ Q)\n(hp : P → R ∧ S)\n(hq : Q → R ∧ S) :\nR ∧ S",
+      "theorem": "ProofChallenges.Logic.c002",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Logic.lean"
+    },
+    {
+      "id": "C003",
+      "category": "Logic",
+      "title": "Existential witness composition",
+      "difficulty": "Intermediate",
+      "problem": "If some element satisfies P, every P-element satisfies Q, and every Q-element satisfies R, prove that an R-element exists.",
+      "strategy": "Extract the existential witness and transport its properties through both implications.",
+      "tactics": [
+        "rcases",
+        "exact"
+      ],
+      "statement": "{α : Type*}\n(P Q R : α → Prop)\n(h : ∃ x, P x)\n(hpq : ∀ x, P x → Q x)\n(hqr : ∀ x, Q x → R x) :\n∃ x, R x",
+      "theorem": "ProofChallenges.Logic.c003",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Logic.lean"
+    },
+    {
+      "id": "C004",
+      "category": "Algebra",
+      "title": "Fourth-power polynomial expansion",
+      "difficulty": "Foundational",
+      "problem": "Establish the binomial expansion of (a+b)^4.",
+      "strategy": "Normalize both polynomial expressions in a commutative ring.",
+      "tactics": [
+        "ring"
+      ],
+      "statement": "{R : Type*} [CommRing R]\n(a b : R) :\n(a + b)^4 =\n  a^4 + 4*a^3*b + 6*a^2*b^2 +\n  4*a*b^3 + b^4",
+      "theorem": "ProofChallenges.Algebra.c004",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Algebra.lean"
+    },
+    {
+      "id": "C005",
+      "category": "Algebra",
+      "title": "Three-variable algebraic identity",
+      "difficulty": "Intermediate",
+      "problem": "Factor the sum of three cubes minus three times their product.",
+      "strategy": "Use polynomial normalization to establish the classical cubic factorization.",
+      "tactics": [
+        "ring"
+      ],
+      "statement": "{R : Type*} [CommRing R]\n(a b c : R) :\na^3 + b^3 + c^3 - 3*a*b*c =\n  (a+b+c) *\n  (a^2+b^2+c^2-a*b-b*c-c*a)",
+      "theorem": "ProofChallenges.Algebra.c005",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Algebra.lean"
+    },
+    {
+      "id": "C006",
+      "category": "Algebra",
+      "title": "Three-variable quadratic inequality",
+      "difficulty": "Intermediate",
+      "problem": "Prove that the square of the sum of three real numbers is at most three times the sum of their squares.",
+      "strategy": "Use nonnegativity of the three pairwise squared differences.",
+      "tactics": [
+        "have",
+        "sq_nonneg",
+        "nlinarith"
+      ],
+      "statement": "(a b c : ℝ) :\n(a+b+c)^2 ≤ 3*(a^2+b^2+c^2)",
+      "theorem": "ProofChallenges.Algebra.c006",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Algebra.lean"
+    },
+    {
+      "id": "C007",
+      "category": "Algebra",
+      "title": "Strict positivity of a quadratic",
+      "difficulty": "Intermediate",
+      "problem": "Prove that x^2 + 2x + 2 is strictly positive for every real x.",
+      "strategy": "Complete the square and use its nonnegativity.",
+      "tactics": [
+        "have",
+        "sq_nonneg",
+        "nlinarith"
+      ],
+      "statement": "(x : ℝ) :\n0 < x^2 + 2*x + 2",
+      "theorem": "ProofChallenges.Algebra.c007",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Algebra.lean"
+    },
+    {
+      "id": "C008",
+      "category": "NumberTheory",
+      "title": "Divisibility of linear combinations",
+      "difficulty": "Intermediate",
+      "problem": "If d divides a and b, prove that d divides ma+nb for arbitrary natural numbers m and n.",
+      "strategy": "Extract divisibility witnesses and construct a witness for the linear combination.",
+      "tactics": [
+        "rcases",
+        "refine",
+        "ring"
+      ],
+      "statement": "(d a b m n : ℕ)\n(ha : d ∣ a)\n(hb : d ∣ b) :\nd ∣ m*a+n*b",
+      "theorem": "ProofChallenges.NumberTheory.c008",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/NumberTheory.lean"
+    },
+    {
+      "id": "C009",
+      "category": "NumberTheory",
+      "title": "Sum of consecutive odd integers",
+      "difficulty": "Intermediate",
+      "problem": "Prove that the sum of the first n positive odd integers equals n squared.",
+      "strategy": "Induct on n, expand the final summand, and normalize the resulting polynomial.",
+      "tactics": [
+        "induction",
+        "simp",
+        "rw",
+        "ring"
+      ],
+      "statement": "(n : ℕ) :\n(∑ k ∈ Finset.range n, (2*k+1)) = n^2",
+      "theorem": "ProofChallenges.NumberTheory.c009",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/NumberTheory.lean"
+    },
+    {
+      "id": "C010",
+      "category": "NumberTheory",
+      "title": "Sum of squares",
+      "difficulty": "Advanced",
+      "problem": "Prove the denominator-free identity for the sum of the squares of the first n positive integers.",
+      "strategy": "Use induction and a scaled sum identity to avoid natural-number division.",
+      "tactics": [
+        "induction",
+        "simp",
+        "rw",
+        "calc",
+        "ring"
+      ],
+      "statement": "(n : ℕ) :\n6 * (∑ k ∈ Finset.range n, (k+1)^2) =\n  n*(n+1)*(2*n+1)",
+      "theorem": "ProofChallenges.NumberTheory.c010",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/NumberTheory.lean"
+    },
+    {
+      "id": "C011",
+      "category": "SetsAndFunctions",
+      "title": "Set difference distributivity",
+      "difficulty": "Intermediate",
+      "problem": "Prove that removing C from the union of A and B equals the union of their individual differences with C.",
+      "strategy": "Apply set extensionality and reduce the problem to propositional logic.",
+      "tactics": [
+        "ext",
+        "simp",
+        "tauto"
+      ],
+      "statement": "{α : Type*}\n(A B C : Set α) :\n(A ∪ B) \\ C = (A \\ C) ∪ (B \\ C)",
+      "theorem": "ProofChallenges.SetsAndFunctions.c011",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/SetsAndFunctions.lean"
+    },
+    {
+      "id": "C012",
+      "category": "SetsAndFunctions",
+      "title": "Injectivity of affine functions",
+      "difficulty": "Intermediate",
+      "problem": "Prove that x maps to ax+b injectively over the reals whenever a is nonzero.",
+      "strategy": "Cancel the translation and use the nonzero coefficient to cancel multiplication.",
+      "tactics": [
+        "intro",
+        "change",
+        "have",
+        "linarith",
+        "mul_left_cancel₀"
+      ],
+      "statement": "(a b : ℝ)\n(ha : a ≠ 0) :\nFunction.Injective (fun x : ℝ => a*x+b)",
+      "theorem": "ProofChallenges.SetsAndFunctions.c012",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/SetsAndFunctions.lean"
+    },
+    {
+      "id": "C013",
+      "category": "LinearAlgebra",
+      "title": "Linear transformation of weighted differences",
+      "difficulty": "Intermediate",
+      "problem": "Show that a linear transformation preserves weighted vector differences.",
+      "strategy": "Combine linearity under subtraction and scalar multiplication.",
+      "tactics": [
+        "simp",
+        "map_sub",
+        "map_smul"
+      ],
+      "statement": "{V W : Type*}\n[AddCommGroup V] [Module ℝ V]\n[AddCommGroup W] [Module ℝ W]\n(T : V →ₗ[ℝ] W)\n(a b : ℝ)\n(u v : V) :\nT (a • u - b • v) =\n  a • T u - b • T v",
+      "theorem": "ProofChallenges.LinearAlgebra.c013",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/LinearAlgebra.lean"
+    },
+    {
+      "id": "C014",
+      "category": "LinearAlgebra",
+      "title": "Transpose of a matrix difference",
+      "difficulty": "Intermediate",
+      "problem": "Prove that transposition commutes with matrix subtraction.",
+      "strategy": "Use matrix extensionality and definitional equality of corresponding entries.",
+      "tactics": [
+        "ext",
+        "rfl"
+      ],
+      "statement": "{m n : Type*}\n(A B : Matrix m n ℝ) :\n(A-B).transpose =\n  A.transpose-B.transpose",
+      "theorem": "ProofChallenges.LinearAlgebra.c014",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/LinearAlgebra.lean"
+    },
+    {
+      "id": "C015",
+      "category": "ProbabilityStatistics",
+      "title": "Three-event intersection bound",
+      "difficulty": "Intermediate",
+      "problem": "Prove that the probability of the intersection of three events is bounded above by the probability of each event.",
+      "strategy": "Establish the relevant subset relations and apply measure monotonicity.",
+      "tactics": [
+        "constructor",
+        "apply",
+        "intro",
+        "exact"
+      ],
+      "statement": "{Ω : Type*} [MeasurableSpace Ω]\n(μ : Measure Ω)\n(A B C : Set Ω) :\nμ ((A ∩ B) ∩ C) ≤ μ A ∧\nμ ((A ∩ B) ∩ C) ≤ μ B ∧\nμ ((A ∩ B) ∩ C) ≤ μ C",
+      "theorem": "ProofChallenges.ProbabilityStatistics.c015",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/ProbabilityStatistics.lean"
+    },
+    {
+      "id": "C016",
+      "category": "ProbabilityStatistics",
+      "title": "Empirical mean of affine transformations",
+      "difficulty": "Intermediate",
+      "problem": "Prove that the empirical mean of ax+b equals a times the empirical mean of x plus b for a nonempty finite sample.",
+      "strategy": "Compose the existing mean translation and scaling theorems.",
+      "tactics": [
+        "rw"
+      ],
+      "statement": "{ι : Type*} [Fintype ι] [Nonempty ι]\n(x : ι → ℝ)\n(a b : ℝ) :\nsampleMean (fun i => a*x i+b) =\n  a*sampleMean x+b",
+      "theorem": "ProofChallenges.ProbabilityStatistics.c016",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/ProbabilityStatistics.lean"
+    },
+    {
+      "id": "C017",
+      "category": "ProbabilityStatistics",
+      "title": "Mean squared error symmetry",
+      "difficulty": "Intermediate",
+      "problem": "Prove that the mean squared error between two samples is symmetric.",
+      "strategy": "Show that pointwise squared differences are equal, then transport equality through the empirical mean.",
+      "tactics": [
+        "have",
+        "funext",
+        "ring",
+        "unfold",
+        "rw"
+      ],
+      "statement": "{ι : Type*} [Fintype ι]\n(x y : ι → ℝ) :\nmeanSquaredError x y =\n  meanSquaredError y x",
+      "theorem": "ProofChallenges.ProbabilityStatistics.c017",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/ProbabilityStatistics.lean"
+    },
+    {
+      "id": "C018",
+      "category": "Optimization",
+      "title": "Midpoint convexity of quadratic loss",
+      "difficulty": "Intermediate",
+      "problem": "Prove that quadratic loss at the midpoint is at most the average of the endpoint losses.",
+      "strategy": "Specialize the existing convexity theorem to a weight of one half.",
+      "tactics": [
+        "have",
+        "norm_num",
+        "convert",
+        "ring"
+      ],
+      "statement": "(x y target : ℝ) :\nquadraticLoss ((x+y)/2) target ≤\n  (quadraticLoss x target +\n    quadraticLoss y target)/2",
+      "theorem": "ProofChallenges.Optimization.c018",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Optimization.lean"
+    },
+    {
+      "id": "C019",
+      "category": "Optimization",
+      "title": "One-step quadratic optimization",
+      "difficulty": "Intermediate",
+      "problem": "Prove that a gradient step with learning rate one half produces zero quadratic loss.",
+      "strategy": "Combine the exact minimizer reached by the gradient step with the zero-loss theorem.",
+      "tactics": [
+        "rw",
+        "exact"
+      ],
+      "statement": "(x target : ℝ) :\nquadraticLoss\n  (gradientStep (1/2) x target) target = 0",
+      "theorem": "ProofChallenges.Optimization.c019",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Optimization.lean"
+    },
+    {
+      "id": "C020",
+      "category": "Optimization",
+      "title": "Empirical MSE excess-risk identity",
+      "difficulty": "Advanced",
+      "problem": "Prove that the excess empirical squared error of a constant predictor over the optimal sample mean equals the squared distance from that mean.",
+      "strategy": "Apply the empirical squared-error decomposition to both predictors and cancel their common variance term.",
+      "tactics": [
+        "rw",
+        "ring"
+      ],
+      "statement": "{ι : Type*} [Fintype ι] [Nonempty ι]\n(x : ι → ℝ)\n(c : ℝ) :\nmeanSquaredError x (fun _ : ι => c) -\n  meanSquaredError x\n    (fun _ : ι => sampleMean x) =\n  (c-sampleMean x)^2",
+      "theorem": "ProofChallenges.Optimization.c020",
+      "reference_solution": "ProofChallenges/ReferenceSolutions/Optimization.lean"
+    }
+  ]
+}
