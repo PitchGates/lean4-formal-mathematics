@@ -301,3 +301,19 @@ An unnecessary scalar module assumption was
 removed from the vector cancellation theorem,
 preserving strict linter enforcement and
 improving mathematical generality.
+
+## Checkpoint 26: Probability Theory
+
+- Registered modules: 13
+- Environment theorems: 10
+- Portfolio theorems: 80
+- Total audited theorems: 90
+- New probability theorems: 10
+- Strict mathematical verification: Passed
+- Public interface verification: Passed
+- Full regression verification: Passed
+
+The module formalizes measure-theoretic
+probability properties with explicit
+normalization and measurability assumptions
+where required.

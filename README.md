@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 70 | 100 |
+| Substantive mathematical proofs | 80 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -345,3 +345,20 @@ Interface tests demonstrate theorem reuse over
 abstract and finite-dimensional vector spaces.
 
 Source: [VectorSpaces.lean](FormalMathematics/LinearAlgebra/VectorSpaces.lean)
+
+## Probability Theory
+
+Ten machine-verified theorems formalize
+fundamental probability measure properties,
+normalization, event monotonicity, disjoint
+additivity, complements, intersection bounds,
+and finite union bounds.
+
+The module uses Mathlib measurable spaces,
+measures, probability measure typeclasses,
+and extended nonnegative real numbers.
+
+Interface tests demonstrate theorem reuse
+and integration with the set theory module.
+
+Source: [Events.lean](FormalMathematics/Probability/Events.lean)

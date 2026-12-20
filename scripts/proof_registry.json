@@ -111,6 +111,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Probability theory",
+      "path": "FormalMathematics/Probability/Events.lean",
+      "category": "portfolio",
+      "expected_theorems": 10,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
