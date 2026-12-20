@@ -69,7 +69,7 @@ The structure includes directories reserved for future development.
 | Deliverable | Completed | Target |
 |-------------|-----------|--------|
 | Environment verification proofs | 16 | 16 |
-| Substantive mathematical proofs | 48 | 100 |
+| Substantive mathematical proofs | 54 | 100 |
 | Formal proof challenges | 0 | 20 |
 | Proof evaluation cases | 0 | 30 |
 
@@ -280,3 +280,17 @@ automation, polynomial normalization, and
 mathematical induction.
 
 Source: [Arithmetic.lean](FormalMathematics/NumberTheory/Arithmetic.lean)
+
+## Sets and Set Operations
+
+Six machine-verified set theory theorems cover
+subset transitivity, union associativity,
+distributivity, complements, set differences,
+and intersection monotonicity.
+
+The proofs are generalized over arbitrary
+types and demonstrate set extensionality,
+membership reasoning, classical case analysis,
+and reuse of verified mathematical logic.
+
+Source: [Operations.lean](FormalMathematics/Sets/Operations.lean)

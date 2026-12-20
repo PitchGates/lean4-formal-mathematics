@@ -11,3 +11,4 @@ public import FormalMathematics.Logic.EqualityInduction
 public import FormalMathematics.Algebra.Identities
 public import FormalMathematics.Algebra.Inequalities
 public import FormalMathematics.NumberTheory.Arithmetic
+public import FormalMathematics.Sets.Operations

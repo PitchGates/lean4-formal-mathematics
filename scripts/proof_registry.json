@@ -78,6 +78,17 @@
         "Classical.choice",
         "Quot.sound"
       ]
+    },
+    {
+      "name": "Sets and set operations",
+      "path": "FormalMathematics/Sets/Operations.lean",
+      "category": "portfolio",
+      "expected_theorems": 6,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
     }
   ]
 }
